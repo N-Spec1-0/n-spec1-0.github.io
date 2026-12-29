@@ -1,0 +1,1 @@
+{ "name": "N-Spec", "short_name": "N-Spec", "start_url": "./", "display": "standalone", "background_color": "#34373B", "theme_color": "#000000", "icons": [{ "src": "logo.svg", "sizes": "any", "type": "image/svg+xml" }] }

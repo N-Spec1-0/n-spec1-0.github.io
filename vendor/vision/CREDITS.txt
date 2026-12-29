@@ -1,0 +1,22 @@
+N-Spec photo checker: what it is built from
+
+Model: DINOv2-small, Meta AI, Apache License 2.0 (LICENSE-dinov2.txt). ONNX version: huggingface.co/Xenova/dinov2-small. Unchanged.
+Runtime: ONNX Runtime Web 1.31.1, Microsoft, MIT (LICENSE-onnxruntime.txt).
+
+Starting examples (starter.js) are numbers calculated from these photos. The photos themselves are not included.
+- PV Failure Fact Sheets, Review 2025, IEA PVPS Task 13, report T13-30:2025, ISBN 978-3-907281-71-0, iea-pvps.org
+- Corrosion_Rust, MIT, huggingface.co/datasets/khoaliamle/Corrosion_Rust
+- Wikimedia Commons:
+    File:Pánov (Hodonín) after 2021 South Moravia tornado strike (04).jpg, Tadeáš Bednarz, CC BY-SA 4.0
+    File:PV Seibersdorf 5 (54374959828).jpg, BFV Radkersburg, CC BY-SA 2.0
+    File:ABI Konrad PV Seibersdorf 4 (54373846232).jpg, BFV Radkersburg, CC BY-SA 2.0
+    File:Pánov (Hodonín) after 2021 South Moravia tornado strike (05).jpg, Tadeáš Bednarz, CC BY-SA 4.0
+    File:HK while damaged cable USB Apple Type-A plugs iPhone iPad accessories hardware connector 塑膠硬化 Plastic hardening Power charger data line 金屬疲勞 Metal fatigue May 2017 IX1 01.jpg, Kihopczmaluoch, CC BY-SA 4.0
+    File:Damaged mouse cable.jpg, YellowForester, CC BY-SA 3.0
+    File:Damaged mouse cable USB.JPG, YellowForester, CC BY-SA 3.0
+    File:Holy Cross Catholic Church, Church Street and 36th Street, Latonia, Covington, KY - 52360594916.jpg, w_lemay, CC BY-SA 2.0
+    File:Holy Cross Catholic Church, Church Street and 36th Street, Latonia, Covington, KY - 52360909624.jpg, w_lemay, CC BY-SA 2.0
+    File:Holy Cross Catholic Church, Church Street and 36th Street, Latonia, Covington, KY - 52360913944.jpg, w_lemay, CC BY-SA 2.0
+    File:Disassembled GE fused RCD.JPG, Dmitry G, CC BY-SA 3.0
+    File:Holy Cross Catholic Church, Church Street and 36th Street, Latonia, Covington, KY - 52360836748.jpg, w_lemay, CC BY-SA 2.0
+    File:Holy Cross Catholic Church, Church Street and 36th Street, Latonia, Covington, KY - 52360830548.jpg, w_lemay, CC BY-SA 2.0
